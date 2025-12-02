@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mis Recetas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Mis Recetas 🍳</h1>
+
+  <form action="/agregar-receta" method="POST">
+    <input type="text" name="titulo" placeholder="Título de la receta" required>
+    <textarea name="contenido" placeholder="Escribí tu receta..." required></textarea>
+    <button type="submit">Guardar receta</button>
+  </form>
+
+  <h2>Recetas guardadas</h2>
+  <div id="lista-recetas"></div>
+
+  <a href="/logout">Cerrar sesión</a>
+
+  <script>
+    fetch('/mis-recetas')
+      .then(res => res.json())
+      .then(recetas => {
+        const contenedor = document.getElementById('lista-recetas');
+        if (recetas.length === 0) {
+          contenedor.innerHTML = '<p>No tenés recetas guardadas.</p>';
+        } else {
+          recetas.forEach(r => {
+            contenedor.innerHTML += `
+              <div class="receta">
+                <h3>${r.titulo}</h3>
+                <p>${r.contenido}</p>
+                <small>${r.fecha}</small>
+              </div>
+            `;
+          });
+        }
+      });
+  </script>
+</body>
+</html>

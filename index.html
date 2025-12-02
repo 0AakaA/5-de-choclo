@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="img/LOGO PAGINA CHIKITO.png" type="image/png">
+  <title>5 de Choclo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #f8f9fa, #f4efe3);
+      color: #333;
+    }
+
+    header {
+      background: #E3A64D;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-container img {
+      height: 70px;
+      width: auto;
+    }
+
+    .logo-container h1 {
+      margin: 0;
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      background: rgba(124, 66, 0, 0.591);
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background-color 0.3s, transform 0.2s;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    header nav a:hover {
+      background: rgba(103, 57, 0, 0.591);
+      transform: scale(1.05);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .intro-section img {
+      max-width: 250px;
+      height: auto;
+    }
+
+    .intro-section p {
+      flex: 1;
+    }
+
+    h3 {
+      font-size: 40px;
+      color: #E3A64D;
+      transition: color 0.3s, transform 0.5s;
+    }
+
+    h3:hover {
+      color: #ce800a;
+      transform: scale(1.1);
+    }
+
+    .logocompleto {
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .logocompleto:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    h2 {
+      color: #E3A64D;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1.05em;
+    }
+
+    .listas-container {
+      display: flex;
+      gap: 30px;
+      justify-content: space-between;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .lista-recuadro {
+      flex: 1;
+      min-width: 280px;
+      padding: 20px;
+      border: 3px solid #ffcc7f;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: box-shadow 0.3s;
+    }
+
+    .lista-recuadro h2 {
+      margin-top: 0;
+      color: #E3A64D;
+    }
+
+    ul {
+      line-height: 1.8;
+      font-size: 1.05em;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="img/5 de choclo logo .png" alt="Logo 5 de Choclo">
+      <h1>5 de Choclo</h1>
+    </div>
+    <nav>
+      <a href="login.html">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div style="text-align: center;">
+      <h3>¡BIENVENIDO A 5 DE CHOCLO!</h3>
+    </div>
+    <div class="intro-section">
+      <img class="logocompleto" src="img/logo completo.png" alt="logo de 5 de choclo">
+      <div>
+        <h2>¿De qué trata esta pagina?</h2>
+        <p>
+          <b>5 de Choclo</b> es una plataforma donde podés guardar, organizar y compartir tus recetas favoritas.
+          Todo en un solo lugar, con la posibilidad de editar, eliminar o marcar como destacadas tus preparaciones.
+          Además, contamos con un <b>asistente de cocina inteligente</b> que te ayuda a mejorar tus recetas o crear
+          nuevas
+          ideas.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="listas-container">
+      <div class="lista-recuadro">
+        <h2>¿Qué podés hacer?</h2>
+        <ul>
+          <li>✅ Crear, editar y eliminar tus recetas fácilmente</li>
+          <li>⭐ Marcar tus recetas favoritas</li>
+          <li>🔍 Buscar y filtrar por nombre o fecha</li>
+          <li>🤖 Consultar con el asistente virtual de cocina</li>
+          <li>🔒 Acceder de forma segura con tu usuario y contraseña</li>
+        </ul>
+      </div>
+
+      <div class="lista-recuadro">
+        <h2>Integrantes del equipo</h2>
+        <ul>
+          <li>Pedro Di Prinzio</li>
+          <li>Daisy Churqui</li>
+          <li>Santiago Nicora</li>
+          <li>Lara Teti</li>
+          <li>Carolina Gonzalez Mascaró</li>
+        </ul>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    ©2025 | 5 de Choclo
+  </footer>
+</body>
+
+</html>

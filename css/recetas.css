@@ -1,0 +1,340 @@
+/* ======== Estilo general ======== */
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf2;
+  color: #333;
+  margin: 0;
+  padding: 0px 20px 0px 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #E3A64D;
+  margin-bottom: 10px; 
+}
+
+h2{
+  color: #E3A64D;
+  margin-top: 40px;
+}
+
+.h2-asist {
+  font-size: 40px;
+  color: #E3A64D;
+  margin-top: 40px;
+}
+
+/* ======== marcos explicativos de recetas.php ======== */
+
+.recetas-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.recetas-box {
+  flex: 1 1 300px;
+  border: 2px solid #E3A64D;
+  background-color: #fff8e6;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.btn-recetas {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #E3A64D;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 10px;
+}
+
+.btn-recetas:hover {
+  background-color: #c88f3c;
+  transform: scale(1.05);
+}
+
+.recetas-box {
+  border: 2px solid #E3A64D;
+  background-color: #fff8e6;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 1000px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.recetas-descripcion {
+  margin-top: 15px;
+  font-size: 1em;
+  color: #5a3e1b;
+  line-height: 1.5;
+}
+
+/* ======== Estadísticas ======== */
+.estadisticas {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0 40px 0;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #E3A64D, #f1cc7d);
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.stat-card p {
+  margin: 5px 0 0 0;
+  opacity: 0.9;
+}
+
+
+/* ======== Formulario agregar receta ======== */
+form {
+  margin: 20px auto;
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  width: 95%;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.btn-recetastodo {
+  background-color: #E3A64D;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+
+.btn-recetastodo:hover {
+  background-color: #d5953e;
+}
+
+/* ======== Buscador ======== */
+.buscador {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  gap: 10px;
+}
+
+.buscador input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* ======== Filtros ======== */
+.filtros {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filtro-btn {
+  padding: 8px 15px;
+  background: #fff;
+  border: 1px solid #E3A64D;
+  color: #E3A64D;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.filtro-btn:hover,
+.filtro-btn.activo {
+  background: #E3A64D;
+  color: #fff;
+}
+
+/* ======== Tarjetas de receta ======== */
+.receta {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative;
+  width: 90%;
+  max-width: 600px;
+  text-align: left;
+}
+
+.receta h3 {
+  margin-top: 0;
+  color: #E3A64D;
+}
+
+.receta small {
+  display: block;
+  color: #777;
+  margin-top: 8px;
+}
+
+.receta-acciones {
+  margin-top: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-editar {
+  background: #f6c23e;
+  color: #333;
+}
+
+.btn-editar:hover {
+  background: #e0ac2f;
+}
+
+.btn-eliminar {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-eliminar:hover {
+  background: #c82333;
+}
+
+.btn-favorito {
+  background: #28a745;
+  color: white;
+}
+
+.btn-favorito:hover {
+  background: #218838;
+}
+
+.favorito-star {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 24px;
+}
+
+/* ======== Modal ======== */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal.activo {
+  display: flex;
+}
+
+.modal-contenido {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.cerrar-modal {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+}
+
+/* ======== Chat ======== */
+.chat-container {
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1200px;
+  max-height: 700px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#lista-recetas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.receta {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
